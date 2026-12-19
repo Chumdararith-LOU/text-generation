@@ -10,7 +10,7 @@ Compare two four-gram models on the same unseen text, generate from each and exp
 
 | Role | First independent step | Before the Thursday, December 24 review |
 |---|---|---|
-| Lead · LOU Chumdararith | [Read 10](docs/lessons/10-experiments-and-evaluation.md) and define the scoring inputs | Bring a token-count convention and an example of a perplexity check |
+| LOU Chumdararith | [Read 10](docs/lessons/10-experiments-and-evaluation.md) and define the scoring inputs | Bring a token-count convention and an example of a perplexity check |
 | Member 2 | [Record a source](data/README.md) and sketch three partitions | Show the vocabulary, partition sizes and shared counts |
 | Member 3 | [Read 06](docs/lessons/06-backoff.md) and trace a missing context | Show how LM1 handles a known and an unknown history |
 | Member 4 | [Read 07](docs/lessons/07-add-k-smoothing.md) and [08](docs/lessons/08-interpolation.md) | Show one smoothed term and how weights affect a prediction |

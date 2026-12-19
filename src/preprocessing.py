@@ -1,4 +1,4 @@
-"""Sopheap Sothiphak · DATA-01. Interface only."""
+"""Phak · DATA-01. Interface only."""
 
 
 def prepare_corpus(text):

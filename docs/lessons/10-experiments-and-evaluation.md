@@ -61,7 +61,7 @@ Choose your own examples. Compare a short hand calculation with the log calculat
 
 ## From trials to the report
 
-1. **December 25** — LOU Chumdararith makes the evaluator available for validation. SOK KIMHENG records an ID, four weights, $k$ and validation perplexity per row in [validation.csv](../../results/validation.csv).
+1. **December 25** — Rith makes the evaluator available for validation. Kimheng records an ID, four weights, $k$ and validation perplexity per row in [validation.csv](../../results/validation.csv).
 2. **December 26** — Select settings using validation evidence. Record the reason and freeze them. Keep the test set unused.
 3. **December 27** — Score both finalized models on the shared test events. Save model ID, event count and perplexity in [perplexity.csv](../../results/perplexity.csv). Link the run, settings and revision in EVAL-01. Explain a genuine infinite score explicitly.
 4. **December 28** — Ask a reviewer to reproduce the run. Record any defect and correction. Preserve earlier evidence and avoid selecting new settings using test results.

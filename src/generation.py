@@ -1,4 +1,4 @@
-"""Sreng Sopheakanha · GEN-01. Interface only."""
+"""Kanha · GEN-01. Interface only."""
 
 
 def generate(model, seed, max_tokens):

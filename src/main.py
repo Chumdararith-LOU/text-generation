@@ -1,4 +1,4 @@
-"""LOU Chumdararith · INT-01. Interface only."""
+"""Rith · INT-01. Interface only."""
 
 
 def main():

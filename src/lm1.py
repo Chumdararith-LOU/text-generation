@@ -1,4 +1,4 @@
-"""Pholl chanphayuk · LM1-01. Interface only."""
+"""Phayuk · LM1-01. Interface only."""
 
 
 def build_model(counts, vocabulary):

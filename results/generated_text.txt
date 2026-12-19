@@ -1,0 +1,11 @@
+Model: LM1
+Input seed:
+Maximum tokens:
+Selection and stop rule:
+Generated output:
+
+Model: LM2
+Input seed:
+Maximum tokens:
+Selection and stop rule:
+Generated output:

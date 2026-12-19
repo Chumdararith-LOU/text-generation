@@ -58,10 +58,10 @@ Make four notes before drafting.
 
 | Space | Reader's question | Contributor |
 |---|---|---|
-| First half of page 1 | What corpus, split, tokenizer and vocabulary were used? | Lead and Member 2 |
-| Second half of page 1 | How do the models differ? Which settings were selected and why? | Members 3 and 4 |
-| First half of page 2 | What did the final comparison and two generated examples show? | Lead and Member 5 |
-| Remaining space | What is supported, uncertain or limited? Which sources were used? | Everyone, compiled by Member 5 |
+| First half of page 1 | What corpus, split, tokenizer and vocabulary were used? | LOU Chumdararith and Sopheap Sothiphak |
+| Second half of page 1 | How do the models differ? Which settings were selected and why? | Pholl chanphayuk and SOK KIMHENG |
+| First half of page 2 | What did the final comparison and two generated examples show? | LOU Chumdararith and Sreng Sopheakanha |
+| Remaining space | What is supported, uncertain or limited? Which sources were used? | Everyone, compiled by Sreng Sopheakanha |
 
 For one page, shorten background and examples first. Keep the settings, score table, comparison and limitations readable. Check the actual rendered length. The brief supplies no submission format or grading weights.
 

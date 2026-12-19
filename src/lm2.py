@@ -1,4 +1,4 @@
-"""Member 4 · LM2-01. Interface only."""
+"""SOK KIMHENG · LM2-01. Interface only."""
 
 
 def build_model(counts, vocabulary, weights, k):

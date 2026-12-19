@@ -1,6 +1,6 @@
 # Corpus record · DATA-01
 
-Member 2 fills this record. Keep raw and prepared data local. Give teammates enough detail to retrieve the same material.
+Sopheap Sothiphak fills this record. Keep raw and prepared data local. Give teammates enough detail to retrieve the same material.
 
 | Decision | Student record |
 |---|---|

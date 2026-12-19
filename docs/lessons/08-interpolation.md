@@ -45,7 +45,7 @@ The lists run from unigram to four-gram. Pairing in a different order changes th
 
 ## From a row to a model
 
-For each order, decide which suffix of the same history it needs. Use the matching training counts and the prediction vocabulary from Member 2. Calculate add-k at each order before applying weights. Use the same weights for every candidate in a given comparison. Decide how the first few words of a sequence obtain their histories before scoring.
+For each order, decide which suffix of the same history it needs. Use the matching training counts and the prediction vocabulary from Sopheap Sothiphak. Calculate add-k at each order before applying weights. Use the same weights for every candidate in a given comparison. Decide how the first few words of a sequence obtain their histories before scoring.
 
 Why does normalization work? Across all candidates, each smoothed distribution totals one. A weighted sum of those totals is exactly the sum of the weights, also one.
 

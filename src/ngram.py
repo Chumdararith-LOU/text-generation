@@ -1,4 +1,4 @@
-"""Member 2 · NGRAM-01. Interface only."""
+"""Sopheap Sothiphak · NGRAM-01. Interface only."""
 
 
 def build_counts(training_data):

@@ -6,11 +6,11 @@ These six **supplementary team lessons** continue the numbering after `05 n-gram
 
 | Read | Question to answer | Useful for |
 |---|---|---|
-| [06 · Backoff](06-backoff.md) | What happens when the history is missing? | Member 3, Member 2 |
-| [07 · Add-k](07-add-k-smoothing.md) | Where does the probability for an unseen word come from? | Member 4 |
-| [08 · Interpolation](08-interpolation.md) | How can several orders contribute together? | Member 4, Lead |
-| [09 · Generation](09-text-generation.md) | What changes each time a word is chosen? | Member 5, model owners |
-| [10 · Experiments and evaluation](10-experiments-and-evaluation.md) | Which data can inform a decision and what does perplexity measure? | Lead, all reviewers |
+| [06 · Backoff](06-backoff.md) | What happens when the history is missing? | Pholl chanphayuk, Sopheap Sothiphak |
+| [07 · Add-k](07-add-k-smoothing.md) | Where does the probability for an unseen word come from? | SOK KIMHENG |
+| [08 · Interpolation](08-interpolation.md) | How can several orders contribute together? | SOK KIMHENG, LOU Chumdararith |
+| [09 · Generation](09-text-generation.md) | What changes each time a word is chosen? | Sreng Sopheakanha, model owners |
+| [10 · Experiments and evaluation](10-experiments-and-evaluation.md) | Which data can inform a decision and what does perplexity measure? | LOU Chumdararith, SOK KIMHENG and reviewers |
 | [11 · Analysis and report writing](11-analysis-and-report-writing.md) | Which claims can the evidence support? | All five students |
 
 ## Five words to know first
